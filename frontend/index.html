@@ -4,26 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div class="navbar">
-        <a href="">Home</a>
-        <a href="">Ask Gemini</a>
-        <a href="">Codeforces Stats</a>
-        <a href="">Leetcode Stats </a>
-        <a href="">Quip Posts</a>
-        <a href="">About</a>
-    </div>
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <a href="" class="nav-brand">
+                <span class="brand-dot"></span>
+                Seezo
+            </a>
+            <div class="nav-links">
+                <a href="" class="active">Home</a>
+                <a href="">Ask Gemini</a>
+                <a href="">Codeforces Stats</a>
+                <a href="">Leetcode Stats</a>
+                <a href="">Quip Posts</a>
+                <a href="">About</a>
+            </div>
+        </nav>
+    </header>
+
     <div class="card">
         <img src="images/john.png" alt="My Photo" id="user-image">
-        <h1 id="user-name"> John Doe</h1>
-        <p id="user-gender"> Male</p>
+        <h1 id="user-name">John Doe</h1>
+        <p id="user-gender">Male</p>
         <button onclick="toggleUser()">Toggle User</button>
         <br>
-        <button onclick="randomUser()"> Random User </button>
+        <button onclick="randomUser()">Random User</button>
     </div>
-    
+
     <script src="index.js"></script>
 </body>
 </html>
